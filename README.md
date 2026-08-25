@@ -1,4 +1,4 @@
 # apnacollage-demo
 this is my first git repo
 <br>
-Author-Amit Narute
+Author-Amit Narute (Brainworks)
